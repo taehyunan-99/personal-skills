@@ -1,0 +1,45 @@
+.explain-visual {
+  --bg-primary: light-dark(#f0f8ff, #1e1e1e);
+  --bg-secondary: light-dark(#ffffff, #2a2a2a);
+  --text-primary: light-dark(#1a1a1a, #f0f0f0);
+  --text-secondary: light-dark(#5a5a5a, #a0a0a0);
+  --color-accent: light-dark(#076a63, #63d7ca);
+  --selection-ink: light-dark(#633400, #ffce72);
+  --selection-fill: light-dark(#ffe3ac, #4f3816);
+  --color-accent-hover: light-dark(#05554f, #93e4db);
+  --color-accent-10: rgba(43, 168, 160, .10);
+  --color-accent-05: rgba(43, 168, 160, .05);
+  --button-text: light-dark(#ffffff, #092523);
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --radius-md: 8px;
+  --duration-normal: .3s;
+  --ease-default: cubic-bezier(.25,.1,.25,1);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+}
+.explain-visual .text-muted { color: var(--text-secondary); }
+.explain-visual .btn {
+  color: var(--color-accent);
+  background: transparent;
+  border-color: var(--color-accent);
+  border-radius: var(--radius-md);
+  transition: background-color var(--duration-normal) var(--ease-default);
+}
+.explain-visual .btn:hover { background: var(--color-accent-10); }
+.explain-visual .btn.btn-ghost { border-color: transparent; }
+.explain-visual .btn.btn-ghost:hover { background: var(--color-accent-05); }
+.explain-visual .btn.btn-primary, .explain-visual .btn[aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--button-text);
+}
+.explain-visual .btn.btn-primary:hover, .explain-visual .btn[aria-pressed="true"]:hover {
+  background: var(--color-accent-hover);
+}
+.explain-visual .btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .explain-visual .btn { transition: none; }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explain Visual"
+  short_description: "Explore a source-backed explanation interactively"
+  default_prompt: "Use $explain-visual to turn this explanation into an interactive view."
